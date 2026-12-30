@@ -1,10 +1,10 @@
-# Júnior Rodrigues
+## Júnior Rodrigues
 
-**Dados/BI em saúde + desenvolvimento full-stack.** Coordenador de TI na Fundação Banco de Olhos e fundador da **[KashaTech](https://www.kashaplace.com.br)**, em Petrolina (PE). Transformo operação manual — faturamento, agendamento, pedidos, planilha — em sistema e automação em produção.
+**Dados/BI em saúde + desenvolvimento full-stack.** Coordenador de TI na Fundação Banco de Olhos e fundador da [KashaTech](https://www.kashaplace.com.br), em Petrolina (PE). Transformo operação manual — faturamento, agendamento, pedidos, planilha — em sistema e automação em produção.
 
-<sub>Health data/BI + full-stack development. I build SaaS and automations for clinics and small businesses in Brazil, from data analysis to production deploy.</sub>
+Health data/BI + full-stack development. I build SaaS and automations for clinics and small businesses in Brazil, from data analysis to production deploy.
 
-[LinkedIn](https://www.linkedin.com/in/jrkdev/) · [KashaTech](https://www.kashaplace.com.br) · [Instagram @jrkdev](https://www.instagram.com/jrkdev/) · [Instagram @kashatech](https://www.instagram.com/kashatech/)
+[LinkedIn](https://www.linkedin.com/in/jrkdev/) · [KashaTech](https://www.kashaplace.com.br) · [Instagram @jrkdev](https://www.instagram.com/jrkdev) · [Instagram @kashatech](https://www.instagram.com/kashatech)
 
 ---
 
@@ -32,10 +32,12 @@
 
 | Projeto | O que mostra | Stack |
 |---|---|---|
-| 🔗 **[Encurtador de URLs](https://github.com/Kashalicov/encurtador-url)** | API com testes automatizados, CI, Docker e Swagger — [deploy](https://encurtador-url-api-5txq.onrender.com/docs) | Python, FastAPI, SQLModel, PostgreSQL |
+| 🔗 **[Encurtador de URLs](https://github.com/Kashalicov/encurtador-url)** | API com testes automatizados, CI, Docker e Swagger — [deploy](https://encurtador-url-api-5txq.onrender.com) | Python, FastAPI, SQLModel, PostgreSQL |
 | 🗂️ **[Dashboard Financeiro + API](https://github.com/Kashalicov/dashboard-financeiro)** | Receitas/despesas com gráficos mensais e por categoria — [deploy](https://dashboard-financeiro-lyart-chi.vercel.app) | Node.js, Express, React, Chart.js |
 | 📇 **[Mini CRM + Agendamento](https://github.com/Kashalicov/mini-crm-agendamento)** | Clientes e agendamentos com painel de próximos compromissos — [deploy](https://mini-crm-agendamento.onrender.com) | Python, Flask, PostgreSQL |
 | 📊 **[Análise de Dados (Gapminder)](https://github.com/Kashalicov/analise-dados-gapminder)** | Análise exploratória de expectativa de vida, fertilidade e população (1955–2005) | Python, pandas, matplotlib |
+| 🤖 **[Automação Organizador](https://github.com/Kashalicov/automacao-organizador)** | Organiza arquivos por categoria com modo simulação | Python |
+| 📮 **[CEP em lote](https://github.com/Kashalicov/cep-csv)** | Consulta CEPs via ViaCEP e gera relatório em CSV | Python |
 
 ## 🛠️ Stack
 
@@ -49,8 +51,8 @@
 
 ## 📣 Conteúdo
 
-Publico sobre desenvolvimento, automações e análise de dados no **[@jrkdev](https://www.instagram.com/jrkdev/)** e bastidores da empresa no **[@kashatech](https://www.instagram.com/kashatech/)**.
+Publico sobre desenvolvimento, automações e análise de dados no [@jrkdev](https://www.instagram.com/jrkdev) e bastidores da empresa no [@kashatech](https://www.instagram.com/kashatech).
 
 ---
 
-<sub>Quer tirar trabalho manual da sua operação ou trocar ideia sobre dados em saúde e SaaS? Chama no <a href="https://www.linkedin.com/in/jrkdev/">LinkedIn</a> ou pelo <a href="https://www.kashaplace.com.br">site da KashaTech</a>.</sub>
+Quer tirar trabalho manual da sua operação ou trocar ideia sobre dados em saúde e SaaS? Chama no LinkedIn ou pelo [site da KashaTech](https://www.kashaplace.com.br).
